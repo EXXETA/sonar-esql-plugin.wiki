@@ -6,7 +6,8 @@ Simply place the plugin-jar in the plugin directory of SonarQube. (<SonarQube in
 
 ## Analyzing ESQL code
 ### Standalone using SonarQubeRunner
-TBD
+- Follow the instructions here: https://docs.sonarqube.org/display/SONARQUBE45/Installing+and+Configuring+SonarQube+Runner
+- Start SonarQube runner as described here: https://docs.sonarqube.org/display/SONARQUBE45/Analyzing+with+SonarQube+Runner
 ### Using Jenkins and SonarQubeRunner
 TBD
 
