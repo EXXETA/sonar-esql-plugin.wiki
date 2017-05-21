@@ -1,5 +1,14 @@
 Welcome to the sonar-esql-plugin wiki!
 
+## Prerequisite
+### Plugin version 1.*
+IIB-Version: version 7 and later  
+Sonar-Version: 5.4.2
+
+### Plugin version 2.* (Not released yet)
+IIB-Version: version 7 and later  
+Sonar-Version: 5.6 and later
+
 ## Installation
 
 Simply place the plugin-jar in the plugin directory of SonarQube. (<SonarQube install-directory>\extensions\plugins)
