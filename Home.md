@@ -19,6 +19,8 @@ https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner
 ### Using Jenkins and SonarQube Scanner
 https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner+for+Jenkins
 
+[[Code Coverage]]
+
 ## Checks
 
 * CommentRegularExpressionCheck
