@@ -42,3 +42,19 @@ https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner+for+Jen
 * VariableNameCheck
 * PropagateToLabelCheck
 * ConstantNameCheck
+
+### Requirements for new checks
+
+* Implement the logic in the package com.exxeta.iss.sonar.esql.check
+  * The name of the Class must end with "Check"
+  * The key of the rule must match the classname (excluding Check)
+
+* Add a JUnit Test in the package com.exxeta.iss.sonar.esql.check
+  * The name of the test class must match the check class plus a suffix Test
+  * The test coverage should be more than 80%
+
+* Add the test to the Checklist (com.exxeta.iss.sonar.esql.check)
+
+* Add a HTML and a JSON description of the check
+  * Folder: esql-checks\src\main\resources\org\sonar\l10n\esql\rules\esql
+
