@@ -45,6 +45,8 @@ https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner+for+Jen
 * VariableNameCheck
 * PropagateToLabelCheck
 * ConstantNameCheck
+* [And a lot more](../../blob/master/esql-checks/src/main/java/com/exxeta/iss/sonar/esql/check/CheckList.java)
+
 
 ### Requirements for new checks
 
@@ -60,4 +62,6 @@ https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner+for+Jen
 
 * Add a HTML and a JSON description of the check
   * Folder: esql-checks\src\main\resources\org\sonar\l10n\esql\rules\esql
+
+There is a tutorial how to create [new rules](How-to-create-a-new-rule-in-SonarESQLPlugin).
 
