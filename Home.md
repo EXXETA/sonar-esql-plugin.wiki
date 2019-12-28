@@ -50,7 +50,7 @@ https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner+for+Jen
 * VariableNameCheck
 * PropagateToLabelCheck
 * ConstantNameCheck
-* [And a lot more](../../blob/master/esql-checks/src/main/java/com/exxeta/iss/sonar/esql/check/CheckList.java)
+* [And a lot more](../blob/master/esql-checks/src/main/java/com/exxeta/iss/sonar/esql/check/CheckList.java)
 
 
 ### Requirements for new checks
