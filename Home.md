@@ -12,6 +12,11 @@ Sonar-Version: 5.6 and later
 ### Plugin version 2.3.*
 IIB-Version: version 7 and later  
 Sonar-Version: 6.7 and later
+
+### Plugin version 3.*
+IIB-Version: version 7 and later  
+Sonar-Version: 7.9 and later
+
 ## Installation
 
 Simply place the plugin-jar in the plugin directory of SonarQube. (<SonarQube install-directory>\extensions\plugins)
