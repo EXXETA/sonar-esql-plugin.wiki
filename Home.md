@@ -19,7 +19,9 @@ Sonar-Version: 7.9 and later
 
 ## Installation
 
-Simply place the plugin-jar in the plugin directory of SonarQube. (<SonarQube install-directory>\extensions\plugins)
+* Simply place the plugin-jar in the plugin directory of SonarQube. (<SonarQube install-directory>\extensions\plugins)#
+* Remove any previous versions of the same plugins
+* Restart your SonarQube Server
 
 ## Analyzing ESQL code
 ### Standalone using SonarQube Scanner
