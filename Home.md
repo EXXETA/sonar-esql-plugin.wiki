@@ -19,7 +19,7 @@ Sonar-Version: 7.9 and later
 
 ## Installation
 
-* Simply place the plugin-jar in the plugin directory of SonarQube. (<SonarQube install-directory>\extensions\plugins)#
+* Simply place the plugin-jar in the plugin directory of SonarQube. ($SONARQUBE_HOME\extensions\plugins)
 * Remove any previous versions of the same plugins
 * Restart your SonarQube Server
 
@@ -29,9 +29,12 @@ https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner
 ### Using Jenkins and SonarQube Scanner
 https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner+for+Jenkins
 
-[[Code Coverage]]
+## Features
+### [[Metrics]]
 
-## Checks
+### [[Code Coverage]]
+
+### Checks
 
 * CommentRegularExpressionCheck
 * ElseIfWithoutElseCheck
