@@ -5,7 +5,7 @@ Welcome to the sonar-esql-plugin wiki!
 IIB-Version: version 7 and later  
 Sonar-Version: 5.4.2
 
-### Plugin version 2.0.* - 2.2.*
+### Plugin version 2.0.* - 2.2.* (deprecated)
 IIB-Version: version 7 and later  
 Sonar-Version: 5.6 and later
 
